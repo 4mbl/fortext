@@ -6,6 +6,7 @@ Text stylizer for Python. Mainly useful for CLI output.
 
 - [Table of Contents](#table-of-contents)
   - [Installation](#installation)
+- [Development](#development)
 - [Usage](#usage)
   - [Text styling](#text-styling)
   - [Print all styles](#print-all-styles)
@@ -18,6 +19,17 @@ Use pip to install `fortext`.
 
 ```bash
 python3 -m pip install --upgrade fortext
+```
+
+## Development
+
+```bash
+uv sync --locked
+uv run --locked pytest tests
+uv run --locked ruff format --check .
+uv run --locked ruff check . --extend-exclude=tests
+uv run --locked mypy src/
+uv build
 ```
 
 ## Usage
